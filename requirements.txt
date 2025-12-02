@@ -1,0 +1,14 @@
+# Core Dask ecosystem for distributed computation
+dask[distributed]>=2023.12.0
+dask-expr
+
+# Data manipulation and in-memory data structures
+pandas>=2.0.0
+numpy>=1.24.0
+
+# High-performance I/O for Parquet files (used by Dask's to_parquet)
+pyarrow>=14.0.0
+
+holidays>=0.35
+
+matplotlib>=3.8.0
