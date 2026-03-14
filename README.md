@@ -1,6 +1,7 @@
-# 📡 IoT Monitoring Platform — Data Generation, Batch Analytics & Streaming Simulation
+# 📡 IoT Monitoring Platform — Data Generation, Batch Analytics & Streaming Simulation using Python (Dask, Pandas, Numpy, Data structures)
+(This is a core Python based project for data-generation of very large size (60+GB) and performing analysis on large data that does not fit in memory)
 
-This repository implements the core components of an IoT monitoring platform, capable of:
+This repository implements the core components of an IoT monitoring platform using Python packages, capable of:
 
 * Generating **60GB+ historical sensor data**
 * Running large-scale **batch analytics** across all Mondays of 2020
