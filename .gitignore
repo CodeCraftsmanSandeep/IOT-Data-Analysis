@@ -4,3 +4,4 @@ venv/
 data/
 data-10/
 dev/
+.DS_Store
