@@ -1,7 +1,28 @@
+# Bytecode and packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
 venv/
-*/__pycache__/
-.vscode/
+
+# Generated datasets and pipeline outputs
 data/
-data-10/
-dev/
+outputs/
+task1_outputs/
+task2_outputs/
+*.parquet
+
+# Editors and OS
+.vscode/
+.idea/
 .DS_Store

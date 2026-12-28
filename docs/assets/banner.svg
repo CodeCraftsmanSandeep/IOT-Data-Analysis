@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">IoT Data Analysis pipeline</title>
+  <desc id="desc">Animated banner showing sensor generation, Parquet storage, batch analytics, and streaming snapshots.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#123A56"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4C9BE8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#7ED0C6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4C9BE8" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+  <text x="56" y="78" fill="#F4F8FB" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700">IoT Data Analysis</text>
+  <text x="56" y="118" fill="#B7C9D6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Out-of-core generation, Monday batch analytics, and streaming snapshots</text>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#E8F1F6">
+    <rect x="56" y="160" width="180" height="64" rx="12" fill="#173E5C"/>
+    <text x="146" y="198" text-anchor="middle">Generate</text>
+    <rect x="316" y="160" width="180" height="64" rx="12" fill="#173E5C"/>
+    <text x="406" y="198" text-anchor="middle">Parquet</text>
+    <rect x="576" y="160" width="180" height="64" rx="12" fill="#173E5C"/>
+    <text x="666" y="198" text-anchor="middle">Batch</text>
+    <rect x="836" y="160" width="180" height="64" rx="12" fill="#173E5C"/>
+    <text x="926" y="198" text-anchor="middle">Stream</text>
+  </g>
+
+  <g stroke="#7ED0C6" stroke-width="3" fill="none">
+    <path d="M236 192 H316"/>
+    <path d="M496 192 H576"/>
+    <path d="M756 192 H836"/>
+  </g>
+  <circle r="6" fill="#F2C14E">
+    <animateMotion dur="4.8s" repeatCount="indefinite" path="M236 192 H316 H496 H576 H756 H836 H1016"/>
+  </circle>
+  <rect x="56" y="244" width="1088" height="6" rx="3" fill="url(#pulse)">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

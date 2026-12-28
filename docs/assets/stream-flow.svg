@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 168" role="img" aria-labelledby="title desc">
+  <title id="title">Streaming replay flow</title>
+  <desc id="desc">Animated path from a five-day slice to a simulated clock, latest-value state, and 30-second snapshots.</desc>
+  <rect width="920" height="168" rx="16" fill="#020617"/>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    <rect x="20" y="48" width="140" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="90" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">5-day slice</text>
+    <text x="90" y="98" text-anchor="middle" fill="#94a3b8">sorted events</text>
+
+    <rect x="200" y="48" width="150" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="275" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">Sim clock</text>
+    <text x="275" y="98" text-anchor="middle" fill="#94a3b8">replay timestamps</text>
+
+    <rect x="390" y="48" width="150" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="465" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">Latest values</text>
+    <text x="465" y="98" text-anchor="middle" fill="#94a3b8">one row per sensor</text>
+
+    <rect x="580" y="48" width="150" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="655" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">Every 30s</text>
+    <text x="655" y="98" text-anchor="middle" fill="#94a3b8">write snapshot CSV</text>
+
+    <rect x="770" y="48" width="130" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="835" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">Disk</text>
+    <text x="835" y="98" text-anchor="middle" fill="#94a3b8">outputs/stream</text>
+  </g>
+  <g stroke="#a78bfa" stroke-width="2" fill="none">
+    <path d="M160 84 H200"/>
+    <path d="M350 84 H390"/>
+    <path d="M540 84 H580"/>
+    <path d="M730 84 H770"/>
+  </g>
+  <circle r="4.5" fill="#c4b5fd">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M160,84 H770"/>
+  </circle>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 168" role="img" aria-labelledby="title desc">
+  <title id="title">Monday batch analytics flow</title>
+  <desc id="desc">Animated filter path from the Parquet lake to Monday windows, sensor selection, 10-minute aggregates, and plots.</desc>
+  <rect width="920" height="168" rx="16" fill="#020617"/>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    <rect x="20" y="48" width="130" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="85" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">Parquet</text>
+    <text x="85" y="98" text-anchor="middle" fill="#94a3b8">epoch_ns</text>
+
+    <rect x="190" y="48" width="140" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="260" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">UK Mondays</text>
+    <text x="260" y="98" text-anchor="middle" fill="#94a3b8">09:30–12:30</text>
+
+    <rect x="370" y="48" width="140" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="440" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">Sensors</text>
+    <text x="440" y="98" text-anchor="middle" fill="#94a3b8">index % 3 = 0</text>
+
+    <rect x="550" y="48" width="160" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="630" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">10-min windows</text>
+    <text x="630" y="98" text-anchor="middle" fill="#94a3b8">mean and std</text>
+
+    <rect x="750" y="48" width="150" height="72" rx="10" fill="#0f172a" stroke="#334155"/>
+    <text x="825" y="80" text-anchor="middle" fill="#f8fafc" font-weight="700">CSV + plots</text>
+    <text x="825" y="98" text-anchor="middle" fill="#94a3b8">outputs/batch</text>
+  </g>
+  <g stroke="#22d3ee" stroke-width="2" fill="none">
+    <path d="M150 84 H190"/>
+    <path d="M330 84 H370"/>
+    <path d="M510 84 H550"/>
+    <path d="M710 84 H750"/>
+  </g>
+  <circle r="4.5" fill="#22d3ee">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M150,84 H750"/>
+  </circle>
+</svg>
