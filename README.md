@@ -220,13 +220,6 @@ pytest
 
 CI runs the same lint and test commands on every push to `main`.
 
-## Releases
-
-| Tag | Purpose |
-| --- | --- |
-| [`v1.0.0`](https://github.com/CodeCraftsmanSandeep/IOT-Data-Analysis/releases/tag/v1.0.0) | Packaged library, CLI, tests, and demo path |
-| [`v0.1.0-archive`](https://github.com/CodeCraftsmanSandeep/IOT-Data-Analysis/releases/tag/v0.1.0-archive) | Original assignment requirement, code, and generated outputs |
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
